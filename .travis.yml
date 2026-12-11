@@ -30,7 +30,7 @@ install:
 - pip install -U pip wheel setuptools
 - travis_retry pip install "django==$DJANGO" -e .
 script:
-- coverage run --rcfile=.coveragerc runtests.py
+- bash scripts/verify.sh legacy
 after_success:
 - codecov
 branches:
